@@ -5,6 +5,7 @@
 - Keep connected tools first and make standalone CLI use optional, with pinned commands and protocol/session limits in the setup reference.
 - Allow natural answers while retaining citations, scope checks, release status and gaps; clarify selection beside Multi-cloud Docs.
 - Add dependency-free development checks, offline CI and a manual read-only client smoke recipe.
+- Align native setup with current registry docs: saved changes can use the running Gateway; `add` needs `--no-probe` there, while native live probes still require stopped-Gateway maintenance.
 
 ## 1.1.10 (2026-12-01)
 

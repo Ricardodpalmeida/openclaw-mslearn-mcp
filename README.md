@@ -55,12 +55,13 @@ Use connected Learn tools first, then an existing compatible client. Microsoft's
 
 MCP initialization, version negotiation and sessions belong to the client. A successful sessionless request does not establish a stateless API; see [protocol details](references/mcp-details.md#protocol-and-direct-http). Answers can use natural prose while retaining citations, relevant release status, Q&A disclosure and unresolved gaps.
 
-To connect the server natively in OpenClaw, register it during authorized Gateway maintenance, because current configuration changes and live probes need a stopped Gateway:
+For authorized native setup, current OpenClaw supports saved changes through the running Gateway. Add `--no-probe` to avoid its default offline-only probe:
 
 ```bash
-openclaw mcp add mslearn --url https://learn.microsoft.com/api/mcp --transport streamable-http
-openclaw mcp doctor mslearn --probe
+openclaw mcp add mslearn --url https://learn.microsoft.com/api/mcp --transport streamable-http --no-probe
 ```
+
+Check installed-version support against the [registry documentation](https://docs.openclaw.ai/cli/mcp/registry) (checked 2026-12-04). Native live probes such as `openclaw mcp doctor mslearn --probe` still require a stopped Gateway during authorized maintenance. A saved definition is not live validation; verify tools in the intended agent. Do not stop a Gateway merely for a lookup.
 
 Other clients add the same URL over Streamable HTTP, for example `claude mcp add --transport http microsoft-learn https://learn.microsoft.com/api/mcp` in Claude Code or `codex mcp add microsoft-learn --url https://learn.microsoft.com/api/mcp` in Codex. Microsoft's [MCP repository](https://github.com/MicrosoftDocs/mcp) lists the setup for other clients, and [references/mcp-details.md](references/mcp-details.md) covers OpenClaw, mcporter and recovery.
 

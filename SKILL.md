@@ -28,7 +28,7 @@ No `locale` or `product` arguments. Put the product, feature, and version or SKU
 
 Use connected tools first, then an existing compatible client. The official Learn CLI is optional, not an automatic install. Read [MCP setup and recovery](references/mcp-details.md) for pinned CLI commands, existing mcporter hosts or requested setup. MCP needs initialization and negotiated session handling; a successful sessionless request is not a protocol guarantee.
 
-Current OpenClaw CLI configuration changes and live probes require a stopped Gateway; use supported Control UI operations or an existing standalone client while it runs. Reuse setup authorization; do not interrupt a Gateway merely for a lookup. If no client is available, report the access gap.
+Current OpenClaw supports saved changes through the running Gateway (`add --no-probe`); native live probes still require it stopped. Check installed-version support in the setup reference. Reuse setup authorization; do not interrupt a Gateway merely for a lookup. If no client is available, report the access gap.
 
 ## Answer
 
