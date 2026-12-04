@@ -10,11 +10,25 @@
   <img alt="No API key needed" src="https://img.shields.io/badge/API%20key-not%20needed-6B7280?style=flat-square">
 </p>
 
+<p align="center">
+  <a href="#quick-start">Quick start</a> · <a href="#how-it-works">How it works</a> · <a href="#connect-the-learn-server">Connect the Learn server</a> · <a href="#what-is-inside">Package contents</a> · <a href="SKILL.md#answer">Evidence and answers</a> · <a href="CHANGELOG.md">Release notes</a>
+</p>
+
 Models answer Microsoft questions from training data, and Azure tiers, SDK versions and CLI flags change faster than that data. **Microsoft Learn MCP** is an Agent Skill that grounds your agent's answers in Microsoft's current documentation and official code samples, through Microsoft's public [Learn MCP server](https://github.com/MicrosoftDocs/mcp), and cites the pages it used. It covers Azure, .NET, Microsoft 365, Power Platform, Entra ID, Windows and SQL Server, with no API key and no account.
 
-## Quick navigation
+## Quick start
 
-[How it works](#how-it-works) · [Install](#install) · [Connect the Learn server](#connect-the-learn-server) · [Package contents](#what-is-inside) · [Evidence and answers](SKILL.md#answer) · [Release notes](CHANGELOG.md)
+```bash
+npx skills add Ricardodpalmeida/openclaw-mslearn-mcp
+```
+
+The [skills CLI](https://github.com/vercel-labs/skills) installs it for Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that read Agent Skills. On OpenClaw:
+
+```bash
+openclaw skills install @ricardodpalmeida/mslearn-mcp --global
+```
+
+No API key is needed. Then ask a Microsoft question, for example "how do I give an Azure Function a managed identity?". Manual installs are under [Install](#install).
 
 ## How it works
 
@@ -98,5 +112,5 @@ More skills by the same author:
 | [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Draw clean, hand-drawn Excalidraw diagrams for Obsidian or excalidraw.com |
 | [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Turn photos, ISBNs or Goodreads exports into Obsidian book notes |
 | [Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs) | Ground cloud and AI platform answers in each vendor's own current docs |
-| [Self-Improvement Memory](https://github.com/Ricardodpalmeida/self-improvement-memory) | Record attempted fixes and observed evidence for recurring agent problems |
+| [Self-Improvement Memory](https://github.com/Ricardodpalmeida/self-improvement-memory) | Remember what your agents tried, why, and whether it worked |
 | [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python |
