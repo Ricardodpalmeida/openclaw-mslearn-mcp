@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 (2026-12-04)
 
 - Keep connected tools first and make standalone CLI use optional, with pinned commands and protocol/session limits in the setup reference.
 - Allow natural answers while retaining citations, scope checks, release status and gaps; clarify selection beside Multi-cloud Docs.
